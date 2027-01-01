@@ -22,13 +22,13 @@ explains what the analyst, Codex and local code each contributed.
 
 ## Start here
 
-1. [Codex and Chrome setup](docs/CODEX_SETUP.md) — clone, install, attach a
+1. [Codex and Chrome setup](docs/CODEX_SETUP.md): clone, install, attach a
    separate Chrome profile and try one bounded Story objective.
-2. [Reviewer guide](docs/REVIEWER_GUIDE.md) — claims, evidence limits and a
+2. [Reviewer guide](docs/REVIEWER_GUIDE.md): claims, evidence limits and a
    short route through the implementation.
-3. [Architecture](ARCHITECTURE.md) — browser ownership, observation, navigation,
+3. [Architecture](ARCHITECTURE.md): browser ownership, observation, navigation,
    lifecycle and specialist boundaries.
-4. [Agent CLI](agent/README.md) — common commands and their effects.
+4. [Agent CLI](agent/README.md): common commands and their effects.
 
 To run the offline suite from the repository root on Windows:
 

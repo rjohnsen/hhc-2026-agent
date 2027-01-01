@@ -108,7 +108,7 @@ DTMF is implemented as an independent audio-forensics adapter. It downloads the
 published challenge WAV, parses 16-bit PCM, measures the standard DTMF bins in
 overlapping windows, rejects isolated noise detections, and selects the single
 dense cluster matching the objective's stated eight digits. The derived
-sequence—not a stored answer—is submitted through the badge form. The live
+sequence, rather than a stored answer, is submitted through the badge form. The live
 analysis independently recovered all eight frequency pairs from the 98.424
 second recording.
 
