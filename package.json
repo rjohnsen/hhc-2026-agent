@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "scripts": {
+    "test": "node --test agent/*.test.cjs portal-*.test.cjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.65.2"
+  }
+}

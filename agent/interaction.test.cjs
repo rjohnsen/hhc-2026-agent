@@ -1,0 +1,10 @@
+'use strict';
+const {test}=require('node:test'),assert=require('node:assert/strict');
+const {attemptInteraction}=require('./exploration.cjs');
+const {collect}=require('./dialogue-cycle.cjs');
+const silent=()=>Object.assign(Error('No completed dialogue response'),{code:'NO_RESPONSE'});
+test('successful click without response triggers avatar fallback',async()=>{const a=[];await attemptInteraction(['username','avatar'],async m=>{if(m==='username')throw silent();},a);assert.deepEqual(a.map(x=>x.status),['no_response','response']);});
+test('all silent methods report no_response',async()=>{const a=[];await assert.rejects(attemptInteraction(['portrait','username','avatar'],async()=>{throw silent();},a),{code:'NO_RESPONSE'});assert.equal(a.length,3);});
+test('unexpected scene change aborts fallback',async()=>{const a=[];await assert.rejects(attemptInteraction(['username','avatar'],async()=>{throw Error('Unexpected dialogue speaker');},a),/Unexpected/);assert.equal(a.length,1);});
+test('partial dialogue preserved when next response missing',async()=>{let n=0;const r=await collect({advance:async()=>{if(n++)throw silent();},read:async()=>({text:'Hello'}),record:async d=>d});assert.equal(r.status,'partial');assert.equal(r.unique.length,1);});
+test('silent NPC classified without dialogue',async()=>{const r=await collect({advance:async()=>{throw silent();},read:async()=>({text:'Hello'}),record:async d=>d});assert.equal(r.status,'no_response');assert.equal(r.observations,0);});

@@ -1,0 +1,5 @@
+'use strict';const test=require('node:test'),assert=require('node:assert/strict');const {decodeHidReports,decodeHidFieldCandidates,parseGcode}=require('./printer-forensics.cjs');
+test('HID decoder handles shift, releases and backspace',()=>{const r=(m,k)=>[m,0,k,0,0,0,0,0],up=[0,0,0,0,0,0,0,0];assert.equal(decodeHidReports([r(2,4),up,r(0,5),up,r(0,6),up,r(0,42),up,r(0,7),up]),'Abd');});
+test('HID decoder applies cursor editing instead of guessing corrected text',()=>{const r=k=>[0,0,k,0,0,0,0,0],up=[0,0,0,0,0,0,0,0];assert.equal(decodeHidReports([r(4),up,r(5),up,r(7),up,r(80),up,r(6),up]),'abcd');});
+test('HID candidate decoder models unknown pointer caret before backspace',()=>{const r=k=>[0,0,k,0,0,0,0,0],up=[0,0,0,0,0,0,0,0],reports=[r(4),up,r(5),up,r(7),up,r(42),up,r(6),up,r(43),up,r(27),up,r(40),up],fields=decodeHidFieldCandidates(reports);assert.equal(fields[0].includes('acd'),true);assert.deepEqual(fields[1],['x']);});
+test('G-code parser retains state and records extrusion moves',()=>{const segments=parseGcode('G90\nM82\nG92 E0\nG1 X1 Y2 E1\nG1 X3 E2\nG1 Y9\n');assert.deepEqual(segments,[{x1:0,y1:0,x2:1,y2:2,z:0},{x1:1,y1:2,x2:3,y2:2,z:0}]);});

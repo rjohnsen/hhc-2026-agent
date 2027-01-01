@@ -1,0 +1,65 @@
+# Dependencies and local tool caches
+node_modules/
+.cache/
+.codex/
+.agents/
+
+# Authenticated browser state must never enter source control
+chrome-profile/
+chrome-profile-new/
+**/BrowserMetrics-*/
+
+# Runtime state and evidence (preserved locally, not committed)
+artifacts/
+runs/
+world/
+backup/
+.report-revision/
+*.har
+
+# Report content is maintained in the sibling hhc-2026-private repository
+/articles/
+/knowledge/writeups/articles/
+/knowledge/
+
+# Large recovered/binary research material
+recovered/
+portal-recovery/
+portal-recovery.zip
+*.pck
+*.pck.*
+*.zip
+*.gz
+*.pyc
+__pycache__/
+
+# Local screenshots and transient diagnostics
+/agent/frostlink-probe.cjs
+/agent/frostlink-direct.cjs
+/portal-clean-tabs.cjs
+/portal-find-leaderboard.cjs
+/portal-inspect-page.cjs
+/portal-list-tabs.cjs
+/portal-new-identity.cjs
+/portal-open-leaderboard.cjs
+/portal-open.cjs
+/portal-overall-check.cjs
+/portal-source-search.cjs
+/portal-storage-inspect.cjs
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.log
+*.tmp
+room-after-click.png
+
+# Historical snapshot. Kept on disk; migrate deliberately if needed.
+dont touch/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+

@@ -1,0 +1,14 @@
+'use strict';
+const {test}=require('node:test');
+const assert=require('node:assert/strict');
+const {parseArgs}=require('./portal-auto-run.cjs');
+test('level indexes and bounds',()=>{assert.throws(()=>parseArgs([]));assert.throws(()=>parseArgs(['--level','100']));assert.equal(parseArgs(['--level','17']).index,16)});
+test('calibrated canvas click default does not require room point',()=>{const x=parseArgs(['--level','17','--auto-room']);assert.equal(x.auto,true);assert.equal(x.point,null)});
+test('explicit point accepted',()=>{assert.deepEqual(parseArgs(['--level','17','--room-point','0.455,0.626']).point,[0.455,0.626])});
+test('invalid coords rejected',()=>{assert.throws(()=>parseArgs(['--level','17','--room-point','500,300']));assert.throws(()=>parseArgs(['--level','17','--room-point','x,y']))});
+test('timer delay bounded, including zero',()=>{assert.equal(parseArgs(['--level','17','--delay-ms','0']).delayMs,0);assert.equal(parseArgs(['--level','17','--delay-ms','1']).delayMs,1);assert.equal(parseArgs(['--level','17','--delay-ms','10']).delayMs,10);assert.equal(parseArgs(['--level','17','--delay-ms','50']).delayMs,50);assert.throws(()=>parseArgs(['--level','17','--delay-ms','1001']))});
+const {sceneLooksReady}=require('./portal-auto-run.cjs');
+test('splash screen remains not ready',()=>{assert.equal(sceneLooksReady([17,16,17]),false);assert.equal(sceneLooksReady([180,18,16]),false)});
+test('landing screen snow yields readiness',()=>{assert.equal(sceneLooksReady([170,205,200]),true);assert.equal(sceneLooksReady([30,150,120]),true)});
+test('readiness samples must contain exactly three valid readings',()=>{assert.equal(sceneLooksReady([]),false);assert.equal(sceneLooksReady([100,100]),false);assert.equal(sceneLooksReady([120,NaN,100]),true)});
+test('readiness timeout flag bounded',()=>{assert.equal(parseArgs(['--level','17']).readyTimeoutMs,45000);assert.throws(()=>parseArgs(['--level','17','--ready-timeout-ms','500']));assert.equal(parseArgs(['--level','17','--ready-timeout-ms','60000']).readyTimeoutMs,60000)});

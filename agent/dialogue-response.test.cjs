@@ -1,0 +1,11 @@
+'use strict';
+const {test}=require('node:test'),assert=require('node:assert/strict');
+const {waitForDialogue}=require('./exploration.cjs');
+const sample=values=>async()=>({speaker:'NPC',text:values.length>1?values.shift():values[0]});
+const opts={baseline:'A',timeout:100,interval:1,stableSamples:2};
+test('fresh changed dialogue',async()=>assert.equal((await waitForDialogue(sample(['A','B','B']),opts)).text,'B'));
+test('pending followed by same dialogue confirms repetition',async()=>assert.equal((await waitForDialogue(sample(['...','A','A']),opts)).text,'A'));
+test('unchanged stale dialogue is not repetition',async()=>assert.rejects(waitForDialogue(sample(['A']),{...opts,timeout:15}),/No fresh/));
+test('pending dialogue is not a completed response',async()=>assert.rejects(waitForDialogue(sample(['...']),{...opts,timeout:15}),/No completed/));
+test('silent response uses short response deadline',async()=>{const started=Date.now();await assert.rejects(waitForDialogue(sample(['...']),{timeout:1000,responseTimeout:20,interval:2}),/No completed/);assert.ok(Date.now()-started<500);});
+test('active dialogue can stabilize past initial response deadline',async()=>{assert.equal((await waitForDialogue(sample(['B','BC','BCD','BCD','BCD']),{baseline:'A',timeout:500,responseTimeout:5,interval:10,stableSamples:3})).text,'BCD');});

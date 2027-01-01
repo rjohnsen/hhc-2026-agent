@@ -1,0 +1,577 @@
+{
+  "npcs": [
+    {
+      "classes": [
+        "npc-noelboetie",
+        "ent",
+        "npc",
+        "npc-noelboetie-editor-5e58603291",
+        "p--8--1"
+      ],
+      "location": "-8,-1",
+      "name": "Noel Boetie"
+    },
+    {
+      "classes": [
+        "ent",
+        "npc",
+        "npc-snowman",
+        "p--12-0"
+      ],
+      "location": "-12,0",
+      "name": "Snowman"
+    },
+    {
+      "classes": [
+        "ent",
+        "npc",
+        "npc-boothmicrosoft",
+        "p--12-8"
+      ],
+      "location": "-12,8",
+      "name": "Microsoft Booth"
+    },
+    {
+      "classes": [
+        "ent",
+        "npc",
+        "npc-boothsansedu",
+        "p--10-8"
+      ],
+      "location": "-10,8",
+      "name": "Sans.edu Booth"
+    },
+    {
+      "classes": [
+        "ent",
+        "npc",
+        "npc-swagbooth",
+        "p--6-8"
+      ],
+      "location": "-6,8",
+      "name": "Swag Booth"
+    },
+    {
+      "classes": [
+        "ent",
+        "npc",
+        "npc-boothgoogle",
+        "p--4-8"
+      ],
+      "location": "-4,8",
+      "name": "Google Booth"
+    },
+    {
+      "classes": [
+        "npc-ribbbonbowford",
+        "ent",
+        "npc",
+        "npc-ribbbonbowford-editor-8df45f8dbe",
+        "p-20-8"
+      ],
+      "location": "20,8",
+      "name": "Ribb Bonbowford"
+    },
+    {
+      "classes": [
+        "npc-richiegreenbough",
+        "ent",
+        "npc",
+        "p-21-13"
+      ],
+      "location": "21,13",
+      "name": "Richie Greenbough"
+    },
+    {
+      "classes": [
+        "npc-wunorseopenslae",
+        "ent",
+        "npc",
+        "p--1-15"
+      ],
+      "location": "-1,15",
+      "name": "Wunorse Openslae"
+    },
+    {
+      "classes": [
+        "npc-jameslyne",
+        "ent",
+        "npc",
+        "p--14-16"
+      ],
+      "location": "-14,16",
+      "name": "James Lyne"
+    },
+    {
+      "classes": [
+        "ent",
+        "npc",
+        "npc-shiftymcshuffles",
+        "p-13-21"
+      ],
+      "location": "13,21",
+      "name": "Shifty McShuffles"
+    }
+  ],
+  "tokens": [
+    "token-evesnowshoes-editor-873b893250^^^initial",
+    "token-evesnowshoes-editor-873b893250^^^termJigsawCompleted",
+    "token-termPortal_completed",
+    "token-termHHZ_hard_completed",
+    "token-gcPrishing_completed",
+    "token-objMicrosoft_completed",
+    "token-fitzyshortstack-editor-1dda8ee460^^^termSnackeyCompleted",
+    "token-garlandcandlesticks-editor-01777f35bc^^^termHHZCompleted",
+    "token-__init__",
+    "token-tinselupatree-editor-75f61f754c^^^termPrishingPost",
+    "token-objAltar_completed",
+    "token-termPortal_attempted",
+    "token-termHero_hard_completed",
+    "token-giveHintSarif2",
+    "token-fitzyshortstack-editor-1dda8ee460^^^termSnackeyPost",
+    "token-termSantaIce_attempted",
+    "token-goosepixel^^^initial",
+    "token-objBuffer_completed",
+    "token-noelboetie-editor-5e58603291^^^termHeroPost",
+    "token-pineysappington-editor-91d462003b^^^term3dPrinterCompleted",
+    "token-goosesteampunk^^^initial",
+    "token-steakhouseBlueprints_found",
+    "token-giveHintPortal12",
+    "token-gingerbreddie-editor-9a1fde4340^^^termBufferPost",
+    "token-termWhetstone_attempted",
+    "token-bowninecandle-editor-c7a54eff72^^^termMicrosoftCompleted",
+    "token-termMicrosoft_attempted",
+    "token-termSnackeyTerm_attempted",
+    "token-hieroglyph6Translated",
+    "token-objPortal_easy_completed",
+    "token-giveHintPortal3",
+    "token-pepperminstix^^^initial",
+    "token-gcRace_completed",
+    "token-giveHintK8s1",
+    "token-termSarif_completed",
+    "token-alabastersnowball-editor-e273850122^^^termPortalEasyCompleted",
+    "token-hieroglyph1Translated",
+    "token-pineysappington-editor-91d462003b^^^initial",
+    "token-objPortal_hard_completed",
+    "token-giveHintHero1",
+    "token-haveABadge",
+    "token-giveHintDTMF1",
+    "token-jingleringford^^^verified",
+    "token-goosenoir^^^initial",
+    "token-giveHintRace1",
+    "token-termSnackey_vend_completed",
+    "token-objHHZ_completed",
+    "token-bowninecandle-editor-c7a54eff72^^^stuck",
+    "token-tinselupatree-editor-75f61f754c^^^postReveal",
+    "token-giveHintPortal2",
+    "token-objPrinter_completed",
+    "token-termOrientation_completed",
+    "token-badgeVended",
+    "token-termPrishing_unlocked",
+    "token-giveHintSantaIce2",
+    "token-tinselupatree-editor-75f61f754c^^^stuck",
+    "token-alabastersnowball-editor-e273850122^^^memoryTrail",
+    "token-wunorseopenslae^^^stuck",
+    "token-pineysappington-editor-91d462003b^^^term3dPrinterPost",
+    "token-objRace_completed",
+    "token-giveHintAltar2",
+    "token-giveHintPortal13",
+    "token-goosespace^^^initial",
+    "token-richiegreenbough^^^initial",
+    "token-hieroglyph3Translated",
+    "token-giveHintPortal9",
+    "token-gcK8s_completed",
+    "token-poinsettiamcmittens-editor-c4882b475f^^^termReversePost",
+    "token-termHero_attempted",
+    "token-morcelnougat-editor-26bf545128^^^termK8sCompleted",
+    "token-termSnackey_attempted",
+    "token-poinsettiamcmittens-editor-c4882b475f^^^termReverseCompleted",
+    "token-giveHintPortal10",
+    "token-objSarif_completed",
+    "token-objSorting_completed",
+    "token-termK8s_attempted",
+    "token-shiftymcshuffles^^^termDTMFPost",
+    "token-objDTMF_completed",
+    "token-shiftymcshuffles^^^initial",
+    "token-giveHintPrishing1",
+    "token-garlandcandlesticks-editor-01777f35bc^^^termHHZPost",
+    "token-giveHintPrishingIntro",
+    "token-termReverse_completed",
+    "token-goosemisfit^^^initial",
+    "token-jingleringford^^^stillHuman",
+    "token-termMicrosoft_unlocked",
+    "token-gcMicrosoft_completed",
+    "token-termSorting_attempted",
+    "token-termRace_attempted",
+    "token-ribbbonbowford-editor-8df45f8dbe^^^termSortingCompleted",
+    "token-termWhetstone_completed",
+    "token-giveHintRouter2",
+    "token-giveHintFrostLink8",
+    "token-tinselupatree-editor-75f61f754c^^^taskListSolved",
+    "token-termJigsaw_attempted",
+    "token-jingleringford^^^waiting",
+    "token-jingleringford^^^postReveal",
+    "token-entry_visited",
+    "token-tinselupatree-editor-75f61f754c^^^initial",
+    "token-angelcandysalt-editor-c46dae129f^^^termFrostLinkCompleted",
+    "token-termHero_completed",
+    "token-term3dPrinter_hard_completed",
+    "token-coldstorage_visited",
+    "token-command_visited",
+    "token-bowninecandle-editor-c7a54eff72^^^initial",
+    "token-objHero_completed",
+    "token-jameslyne^^^initial",
+    "token-goosechristmas^^^initial",
+    "token-hieroglyph2Translated",
+    "token-evesnowshoes-editor-873b893250^^^termJigsawPost",
+    "token-tinselupatree-editor-75f61f754c^^^taskList",
+    "token-kings_visited",
+    "token-wunorseopenslae^^^termSarifCompleted",
+    "token-giveHintSorting1",
+    "token-jewelloggins^^^postReveal",
+    "token-bubblelightington^^^termWhetstonePost",
+    "token-term3dPrinter_completed",
+    "token-giveHintHHZ2",
+    "token-giveHintSantaIce3",
+    "token-termSorting_completed",
+    "token-gallery_visited",
+    "token-objK8s_completed",
+    "token-spokeToGooseBarry",
+    "token-giveHintFrostLink1",
+    "token-objPrishing_completed",
+    "token-giveHintSqlInjection1",
+    "token-passageway_visited",
+    "token-giveHintPortal7",
+    "token-termSqlInjection_completed",
+    "token-termJigsaw_hard_completed",
+    "token-bowninecandle-editor-c7a54eff72^^^termMicrosoftPost",
+    "token-termSarif_hard_completed",
+    "token-termSqlInjection_hard_completed",
+    "token-objReverse_completed",
+    "token-pepperminstix^^^postWin",
+    "token-termSantaIce_hard_completed",
+    "token-alabastersnowball-editor-e273850122^^^stuck",
+    "token-giveHintPortal5",
+    "token-cockpit_visited",
+    "token-bubblelightington^^^initial",
+    "token-giveHintFrostLink15",
+    "token-gingerbreddie-editor-9a1fde4340^^^termBufferCompleted",
+    "token-objFrostLink_completed",
+    "token-giveHintSqlInjection4",
+    "token-jewelloggins^^^initial",
+    "token-termSnackey_completed",
+    "token-giveHintPrishingProxy",
+    "token-morcelnougat-editor-26bf545128^^^initial",
+    "token-giveHintMicrosoft1",
+    "token-ribbbonbowford-editor-8df45f8dbe^^^termSortingPost",
+    "token-frostlinkRevealed",
+    "token-tanglecoalbox-editor-d13c1ad358^^^postReveal",
+    "token-snackeyTicket_found",
+    "token-hieroglyph4Translated",
+    "token-giveHintFrostLink2",
+    "token-angelcandysalt-editor-c46dae129f^^^pinGossip",
+    "token-spokeToGooseEvelyn",
+    "token-wunorseopenslae^^^termSarifPost",
+    "token-giveHintPrishing2",
+    "token-sparkleredberry-editor-4a8bc4ded0^^^termSqlInjectionPost",
+    "token-garlandcandlesticks-editor-01777f35bc^^^stuck",
+    "token-train_visited",
+    "token-alabastersnowball-editor-e273850122^^^termPortalCompleted",
+    "token-steakhouseBlueprintsGalley_found",
+    "token-termSqlInjection_attempted",
+    "token-spokeToSanta",
+    "token-ribbbonbowford-editor-8df45f8dbe^^^initial",
+    "token-giveItemTrainStation",
+    "token-hieroglyph5Translated",
+    "token-gcRouter_completed",
+    "token-chimneyscissorsticks-editor-63152c5902^^^termSantaIcePost",
+    "token-tinselupatree-editor-75f61f754c^^^termPrishingCompleted",
+    "token-termFrostLink_attempted",
+    "token-hieroglyph7Translated",
+    "token-santacastle^^^gamecomplete",
+    "token-giveHintFrostLink4",
+    "token-giveHintFrostLink9",
+    "token-chimneyscissorsticks-editor-63152c5902^^^initial",
+    "token-alabastersnowball-editor-e273850122^^^termPortalPost",
+    "token-termBuffer_attempted",
+    "token-giveHint3dPrinter1",
+    "token-giveHintRouter4",
+    "token-spokeToGooseJames",
+    "token-angelcandysalt-editor-c46dae129f^^^termFrostLinkPost",
+    "token-angelcandysalt-editor-c46dae129f^^^reminder",
+    "token-santacastle^^^rollCredits",
+    "token-explorerAllRooms",
+    "token-giveHintBuffer1",
+    "token-objJigsaw_completed",
+    "token-chimneyscissorsticks-editor-63152c5902^^^reallyStuck",
+    "token-objOrientation_completed",
+    "token-giveHintPortal1",
+    "token-objSqlInjection_completed",
+    "token-jingleringford^^^postWin",
+    "token-giveItemJackNote",
+    "token-candycanestriper^^^initial",
+    "token-subchamber_visited",
+    "token-giveHintFrostLink14",
+    "token-queens_visited",
+    "token-termPrishing_attempted",
+    "token-spokeToGooseGrace",
+    "token-staging_visited",
+    "token-giveHintOrientation1",
+    "token-giveHintWhetstone1",
+    "token-termRouter_unlocked",
+    "token-endCredits",
+    "token-santacastle^^^afterCredits",
+    "token-termRouter_completed",
+    "token-giveHintFrostLink10",
+    "token-termHHZ_attempted",
+    "token-giveHintSqlInjection3",
+    "token-tanglecoalbox-editor-d13c1ad358^^^termRouterCompleted",
+    "token-giveHintReverse1",
+    "token-termSantaIce_completed",
+    "token-objSantaIce_completed",
+    "token-giveHintPrishingScan",
+    "token-shiftymcshuffles^^^termDTMFCompleted",
+    "token-jewelloggins^^^watching",
+    "token-alabastersnowball-editor-e273850122^^^chamberTrail",
+    "token-antechamber_visited",
+    "token-fitzyshortstack-editor-1dda8ee460^^^initial",
+    "token-snowman^^^postWin",
+    "token-tanglecoalbox-editor-d13c1ad358^^^termRouterPost",
+    "token-termSnackeyTerm_completed",
+    "token-giveHintFrostLink13",
+    "token-termFrostLink_unlocked",
+    "token-surveillance_visited",
+    "token-noelboetie-editor-5e58603291^^^termHeroCompleted",
+    "token-rosemold^^^initial",
+    "token-sparkleredberry-editor-4a8bc4ded0^^^termSqlInjectionCompleted",
+    "token-jewelloggins^^^revealReminder",
+    "token-jingleringford^^^initial",
+    "token-giveHintRouter1",
+    "token-giveHintFrostLink3",
+    "token-termSarif_attempted",
+    "token-objWhetstone_completed",
+    "token-termWhetstone_hard_completed",
+    "token-giveHintJigsaw1",
+    "token-chimneyscissorsticks-editor-63152c5902^^^stuck",
+    "token-alabastersnowball-editor-e273850122^^^termPortalHardCompleted",
+    "token-giveHintSarif1",
+    "token-termReverse_attempted",
+    "token-termOrientation_attempted",
+    "token-giveHintFrostLink6",
+    "token-candycanestriper^^^postWin",
+    "token-tinselupatree-editor-75f61f754c^^^teaser",
+    "token-termPortal_hard_completed",
+    "token-giveHintMicrosoft2",
+    "token-snowman^^^initial",
+    "token-giveHintFrostLink11",
+    "token-objRouter_completed",
+    "token-term3dPrinter_attempted",
+    "token-wombleycube^^^afterCredits",
+    "token-santacastle^^^initial",
+    "token-objSnackey_completed",
+    "token-angelcandysalt-editor-c46dae129f^^^teaser",
+    "token-giveHintPortal6",
+    "token-portalMemoryGuidance",
+    "token-giveHintSnackey1",
+    "token-giveHintFrostLink5",
+    "token-termSnackey_flag_completed",
+    "token-termOrientation_hard_completed",
+    "token-noelboetie-editor-5e58603291^^^initial",
+    "token-giveHintHHZ1",
+    "token-bubblelightington^^^termWhetstoneCompleted",
+    "token-sparkleredberry-editor-4a8bc4ded0^^^initial",
+    "token-giveHintPortal4",
+    "token-poinsettiamcmittens-editor-c4882b475f^^^initial",
+    "token-termHHZ_completed",
+    "token-termPortal_easy_completed",
+    "token-rosemold^^^termRaceCompleted",
+    "token-corridor_visited",
+    "token-alabastersnowball-editor-e273850122^^^initial",
+    "token-termBuffer_completed",
+    "token-alabastersnowball-editor-e273850122^^^phaseTrail",
+    "token-termBuffer_hard_completed",
+    "token-shiftymcshuffles^^^stuck",
+    "token-santacastle^^^waiting",
+    "token-giveHintPortal8",
+    "token-giveHintPortal14",
+    "token-jingleringford^^^stillHumanWin",
+    "token-rosemold^^^termRacePost",
+    "token-termFrostLink_completed",
+    "token-morcelnougat-editor-26bf545128^^^termK8sPost",
+    "token-giveHintRouter3",
+    "token-giveHintSqlInjection2",
+    "token-spokeToGooseLucas",
+    "token-giveHintPortal11",
+    "token-gcDTMF_completed",
+    "token-spokeToGooseOlivia",
+    "token-noelboetie-editor-5e58603291^^^postWin",
+    "token-termRouter_attempted",
+    "token-giveHintDTMF2",
+    "token-termHatStand_attempted",
+    "token-tanglecoalbox-editor-d13c1ad358^^^postWin",
+    "token-tanglecoalbox-editor-d13c1ad358^^^initial",
+    "token-pyramid_visited",
+    "token-termReverse_hard_completed",
+    "token-objPortal_completed",
+    "token-termJigsaw_completed",
+    "token-assembly_visited",
+    "token-giveHintAltar1",
+    "token-vestibule_visited",
+    "token-giveHintFrostLink7",
+    "token-termK8s_unlocked",
+    "token-wombleycube^^^initial",
+    "token-jewelloggins^^^tapeMeasure",
+    "token-approach_visited",
+    "token-gingerbreddie-editor-9a1fde4340^^^termBuffer",
+    "token-angelcandysalt-editor-c46dae129f^^^termFrostLink",
+    "token-chimneyscissorsticks-editor-63152c5902^^^termSantaIceCompleted",
+    "token-giveHintSantaIce1",
+    "token-giveHintFrostLink12"
+  ],
+  "options": [
+    {
+      "value": "area",
+      "name": "Current Area: Castle Approach"
+    },
+    {
+      "value": "__goosesteampunk__",
+      "name": "James"
+    },
+    {
+      "value": "__goosechristmas__",
+      "name": "Evelyn"
+    },
+    {
+      "value": "__noelboetie-editor-5e58603291__",
+      "name": "Noel Boetie"
+    },
+    {
+      "value": "__candycanestriper__",
+      "name": "Candycane Striper"
+    },
+    {
+      "value": "__ribbbonbowford-editor-8df45f8dbe__",
+      "name": "Ribb Bonbowford"
+    },
+    {
+      "value": "__poinsettiamcmittens-editor-c4882b475f__",
+      "name": "Poinsettia McMittens"
+    },
+    {
+      "value": "__goosemisfit__",
+      "name": "Grace"
+    },
+    {
+      "value": "__tinselupatree-editor-75f61f754c__",
+      "name": "Tinsel Upatree"
+    },
+    {
+      "value": "__angelcandysalt-editor-c46dae129f__",
+      "name": "Angel Candysalt"
+    },
+    {
+      "value": "__jingleringford__",
+      "name": "Jingle Ringford"
+    },
+    {
+      "value": "__gingerbreddie-editor-9a1fde4340__",
+      "name": "Ginger Breddie"
+    },
+    {
+      "value": "__garlandcandlesticks-editor-01777f35bc__",
+      "name": "Garland Candlesticks"
+    },
+    {
+      "value": "__goosepixel__",
+      "name": "Lucas"
+    },
+    {
+      "value": "__fitzyshortstack-editor-1dda8ee460__",
+      "name": "Fitzy Shortstack"
+    },
+    {
+      "value": "__rosemold__",
+      "name": "Rose Mold"
+    },
+    {
+      "value": "__bubblelightington__",
+      "name": "Bubble Lightington"
+    },
+    {
+      "value": "__sparkleredberry-editor-4a8bc4ded0__",
+      "name": "Sparkle Redberry"
+    },
+    {
+      "value": "__chimneyscissorsticks-editor-63152c5902__",
+      "name": "Chimney Scissorsticks"
+    },
+    {
+      "value": "__goosenoir__",
+      "name": "Barry"
+    },
+    {
+      "value": "__santacastle__",
+      "name": "Santa"
+    },
+    {
+      "value": "__wombleycube__",
+      "name": "Wombley Cube"
+    },
+    {
+      "value": "__richiegreenbough__",
+      "name": "Richie Greenbough"
+    },
+    {
+      "value": "__morcelnougat-editor-26bf545128__",
+      "name": "Morcel Nougat"
+    },
+    {
+      "value": "__wunorseopenslae__",
+      "name": "Wunorse Openslae"
+    },
+    {
+      "value": "__jameslyne__",
+      "name": "James Lyne"
+    },
+    {
+      "value": "__tanglecoalbox-editor-d13c1ad358__",
+      "name": "Tangle Coalbox"
+    },
+    {
+      "value": "__shiftymcshuffles__",
+      "name": "Shifty McShuffles"
+    },
+    {
+      "value": "__goosespace__",
+      "name": "Olivia"
+    },
+    {
+      "value": "__jewelloggins__",
+      "name": "Jewel Loggins"
+    },
+    {
+      "value": "__evesnowshoes-editor-873b893250__",
+      "name": "Eve Snowshoes"
+    },
+    {
+      "value": "__pepperminstix__",
+      "name": "Pepper Minstix"
+    },
+    {
+      "value": "__pineysappington-editor-91d462003b__",
+      "name": "Piney Sappington"
+    },
+    {
+      "value": "__alabastersnowball-editor-e273850122__",
+      "name": "Alabaster Snowball"
+    },
+    {
+      "value": "__snowman__",
+      "name": "Snowman"
+    },
+    {
+      "value": "__bowninecandle-editor-c7a54eff72__",
+      "name": "Bow Ninecandle"
+    }
+  ]
+}

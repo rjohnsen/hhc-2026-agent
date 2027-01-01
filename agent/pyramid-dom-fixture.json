@@ -1,0 +1,50 @@
+{
+  "doors": [
+    [
+      "door-clicker",
+      "one",
+      "pyramid-approach"
+    ],
+    [
+      "door-clicker",
+      "two",
+      "pyramid-approach"
+    ],
+    [
+      "door-clicker",
+      "three",
+      "pyramid-approach"
+    ],
+    [
+      "door-clicker",
+      "four",
+      "pyramid-approach"
+    ],
+    [
+      "door-clicker",
+      "one",
+      "pyramid-corridor"
+    ],
+    [
+      "door-clicker",
+      "two",
+      "pyramid-corridor"
+    ],
+    [
+      "door-clicker",
+      "three",
+      "pyramid-corridor"
+    ],
+    [
+      "door-clicker",
+      "four",
+      "pyramid-corridor"
+    ]
+  ],
+  "inscriptions": [
+    {
+      "className": "pyramid-inscription",
+      "text": "SIGNS AND WONDERS. FLOOD OUR LITTLE SKY. NO STARS ABOVE US. ONLY EYES. WAITING TO OPEN"
+    }
+  ]
+}

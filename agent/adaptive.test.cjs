@@ -1,0 +1,9 @@
+'use strict';
+const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs/promises'),os=require('node:os'),path=require('node:path');
+const {route,nearest}=require('./navigation.cjs'),m=require('./movement-memory.cjs');
+const s={area:'approach',view:'open',rotation:0,focusBlocked:false,rows:['1111','1111','1111'],origin:{x:13,y:1},player:{x:-13,y:-1},deadEnds:{}};
+test('observed collision produces shortest alternate route, reverse edge remains available',()=>{const a={...s,blockedEdges:['-13,-1>-12,-1']};assert.equal(route(a,s.player,{x:-10,y:-1},{exact:true}).length,5);assert.equal(route(a,{x:-12,y:-1},s.player,{exact:true}).length,1);});
+test('nearest NPC by actual path not input order or geometric distance',()=>{const a={...s,blockedEdges:['-13,-1>-12,-1']};const far={id:'a',x:-10,y:-1},near={id:'z',x:-13,y:1};assert.equal(nearest(a,[far,near]).id,'z');});
+test('learned collision persists and is scoped to layout',async()=>{const root=await fs.mkdtemp(path.join(os.tmpdir(),'hhc-nav-'));try{await m.remember(root,s,{x:-12,y:-1});assert.deepEqual((await m.withMemory(root,s)).blockedEdges,['-13,-1>-12,-1']);assert.deepEqual((await m.withMemory(root,{...s,area:'other'})).blockedEdges,[]);assert.deepEqual((await m.withMemory(root,{...s,rows:['1111']})).blockedEdges,[]);}finally{await fs.rm(root,{recursive:true,force:true});}});
+test('focus or unexpected movement is not evidence of collision',()=>{assert.equal(m.stationary(s,{...s,focusBlocked:true}),false);assert.equal(m.stationary(s,{...s,player:{x:-12,y:-1}}),false);assert.equal(m.stationary(s,s),true);});
+test('alternate approach cell selected when shortest approach blocked',()=>{const a={...s,blockedEdges:['-13,-1>-12,-1']};const p=route(a,s.player,{x:-11,y:-1});assert.equal(p.length,3);assert.deepEqual(p.at(-1),{x:-12,y:-1,key:'ArrowUp'});});
