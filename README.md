@@ -6,6 +6,10 @@ Mode playthrough of the SANS Holiday Hack Challenge 2026. Start with the
 short route through the code. The report and objective writeups live in the
 separate `hhc-2026-private` repository.
 
+For a hands-on review with Codex and a local Chrome Story Mode player, follow
+the [Codex setup guide](docs/CODEX_SETUP.md). It covers installation, the
+separate CDP Chrome profile, a connection check and a bounded live exercise.
+
 The intended lifecycle is:
 
 1. observe the authenticated game session;

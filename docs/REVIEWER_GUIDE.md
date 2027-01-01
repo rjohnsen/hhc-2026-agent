@@ -12,6 +12,14 @@ rehearsal evidence, not completions attributed to the recorded player.
 Codex drove the recorded browser campaign using the local CLI and specialist
 code; the OpenCode command below is an optional, separate entry point.
 
+## Try the agent locally
+
+The [Codex setup guide](CODEX_SETUP.md) gives a Windows PowerShell walkthrough:
+clone and test the repository, launch Chrome with a separate CDP profile,
+verify the Story Mode player, and run a bounded Codex-led demonstration. It
+also explains how to provide the separate writeup repository. Start there if
+you want to exercise the code rather than only read it.
+
 ## Reproduce the offline checks
 
 From the repository root, with Node.js and npm installed:
