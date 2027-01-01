@@ -130,6 +130,8 @@ they are ignored by Git and should not be pasted into public prompts or reports.
 
 If preflight cannot connect, check the separate Chrome window and the
 `/json/version` URL first. If it reports multiple HHC tabs, close the extra
-game tab yourself before continuing. If a challenge opens another tab, use the
-agent's tab-scope commands described in the [agent README](../agent/README.md)
-and preserve unrelated tabs.
+game tab yourself before continuing. Before opening a challenge, run
+`node agent/run.cjs tabs begin <objective-id>`. If that challenge opens another
+tab, run `node agent/run.cjs tabs focus` to select its newest challenge tab.
+After the attempt, run `node agent/run.cjs tabs cleanup`; it closes only
+challenge tabs created since `tabs begin` and preserves unrelated tabs.
