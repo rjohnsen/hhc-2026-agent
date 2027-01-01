@@ -1,8 +1,9 @@
 # HHC local agent
 
 The Node.js CLI attaches to the existing authenticated HHC Chrome session.
-OpenCode invokes the Story worker, while most navigation and challenge steps
-run in local code. The [repository reviewer guide](../docs/REVIEWER_GUIDE.md)
+Codex drove the recorded campaign through this local code. The optional
+OpenCode command can invoke the Story worker, but did not drive the recordings.
+The [repository reviewer guide](../docs/REVIEWER_GUIDE.md)
 describes the current campaign entry point. Stop other browser automation
 before allowing this agent to use the borrowed tab.
 

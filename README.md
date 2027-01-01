@@ -34,6 +34,14 @@ The agent reuses an already authenticated Chrome session through the loopback
 CDP endpoint. It must not launch a second game session or close the user's
 browser.
 
+## Recorded campaign
+
+The five published recordings were driven by **Codex**, with the analyst
+supervising the live game. Codex called and repaired the local navigation and
+challenge code as needed. OpenCode and local models were explored earlier in
+development; they did not control the recorded campaign. The run was
+reference-assisted and included human interventions.
+
 ## Offline validation
 
 ```powershell
@@ -44,7 +52,7 @@ Offline tests use mocks and recorded fixtures. They do not establish that the
 current live game, Chrome endpoint, Ollama service, or remote challenge servers
 are available.
 
-## OpenCode Story Mode campaign
+## Optional OpenCode Story Mode entry point
 
 The OpenCode entry point is `.opencode/commands/play-story.md`.
 Its trusted shell expansion starts `node agent/story-runner.cjs start --wait 25`
@@ -67,12 +75,11 @@ OpenCode from this repository and enter `/play-story`. A player with zero
 visible completion markers receives a fresh Story session under
 `runs/players/<display-name-fingerprint>/`; an established player uses the
 existing rehearsal runtime. The display-name fingerprint is a continuity
-check, not account authentication. In the later **recorded Story run**,
-the analyst and Codex used this engine, manual writeups and live game responses
-to reach all 24 Story objective markers and the castle ending. The run included
-human diagnosis and code repairs. It does not demonstrate an unattended
-one-prompt completion or independent discovery of every solution. The five
-recordings and their verification limits are documented in the separate report.
+check, not account authentication. The recorded Codex campaign described above
+reached all 24 Story objective markers and the castle ending. It does not
+demonstrate that this optional OpenCode command can complete the campaign
+unattended. The five recordings and their verification limits are documented
+in the separate report.
 OpenCode loads `AGENTS.md` as project instructions. The installed OpenCode CLI
 and model/provider credentials are prerequisites on the reviewer's machine.
 For local Ollama, create the configured 16K model from the bundled Modelfile
