@@ -1,7 +1,7 @@
 'use strict';
 
-// A short, deterministic first action for OpenCode's /play-story command.
-// Its output is inserted into the prompt after the browser has visibly moved.
+// A short, deterministic first Story action for a local agent session.
+// It reports the observed baseline, movement and any concrete block.
 const {spawnSync} = require('node:child_process');
 const path = require('node:path');
 const fs = require('node:fs');

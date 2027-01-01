@@ -1,6 +1,6 @@
 'use strict';
 
-// OpenCode starts one background worker instead of blocking on several game steps.
+// Run one local background worker instead of blocking on several game steps.
 const fs=require('node:fs');
 const path=require('node:path');
 const {spawn,spawnSync}=require('node:child_process');

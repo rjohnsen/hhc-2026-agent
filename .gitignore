@@ -54,9 +54,6 @@ __pycache__/
 *.tmp
 room-after-click.png
 
-# Historical snapshot. Kept on disk; migrate deliberately if needed.
-dont touch/
-
 # OS/editor files
 .DS_Store
 Thumbs.db

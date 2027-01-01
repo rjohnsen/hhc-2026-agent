@@ -24,8 +24,8 @@ that this agent discovered or executed a solution independently.
 - Run `npm.cmd test` after changing agent code. Claim only the actions observed
   during the current player's run. A fresh campaign requires its own evidence.
 
-When the user asks OpenCode to “solve HHC2026” or “løs HHC2026”, follow the
-`/play-story` campaign procedure. Begin with the live Chrome preflight and a
-fresh or rehearsal session selected from the observed badge baseline. The
-source readiness audit describes full-campaign gaps; it must not prevent
-working Story paths from running.
+When asked to play Story Mode, begin with the live Chrome preflight and select
+a fresh or rehearsal session from the observed baseline. The source readiness
+audit describes full-campaign gaps; it must not prevent working Story paths
+from running. Narrate each observed action and block, and stop when the live
+game cannot support the next claim.

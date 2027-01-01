@@ -1,6 +1,6 @@
 'use strict';
 
-// Deterministic resume action before OpenCode starts model planning.
+// Deterministic Story resume action.
 const fs=require('node:fs');
 const path=require('node:path');
 const {run,jsonResult,configure}=require('./story-kickoff.cjs');

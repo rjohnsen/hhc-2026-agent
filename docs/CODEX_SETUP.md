@@ -86,8 +86,8 @@ another local CDP port.
 In VS Code, open the **`hhc-2026-agent` folder** and start a local Codex chat
 from the extension. In the desktop app, open that same local folder and select
 Codex. Sign in using the product's normal flow. Codex reads the repository's
-[`AGENTS.md`](../AGENTS.md); no OpenCode configuration or Ollama model is
-required for this route. Give Codex access to run the local Node commands and
+[`AGENTS.md`](../AGENTS.md); no separate local model is required for this
+route. Give Codex access to run the local Node commands and
 connect to `127.0.0.1:9222` if its permissions prompt asks. Keep the game window
 visible to observe movement and challenge tabs.
 

@@ -1,6 +1,6 @@
 'use strict';
 
-// A bounded selector for OpenCode: it exposes the next task, never raw badge data.
+// A bounded selector for the next Story task; never expose raw badge data.
 const {registry}=require('./challenge-registry.cjs');
 const {defaultRegistry}=require('./challenge-adapters.cjs');
 const {run,jsonResult,configure}=require('./story-kickoff.cjs');
